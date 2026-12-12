@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Nayzem gizlilik politikası ve destek">
+<title>Nayzem Gizlilik ve Destek</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap">
+<style>
+/* Layout: one reading column; Turkish first, English below for App Review. Brand = the app's own palette */
+:root {
+  --bg: #F6F8FA; --paper: #FFFFFF; --ink: #1F2328; --muted: #59636E; --line: #D1D9E0;
+  --en: #0969DA; --gold: #BF8700; --ok: #1A7F37; --ok-soft: #DAFBE1;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1115; --paper: #181B22; --ink: #E8EAED; --muted: #9BA3AF; --line: #2B303A; --en: #4493F8; --gold: #E3B341; --ok: #3FB76B; --ok-soft: #16301F; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #0F1115; --paper: #181B22; --ink: #E8EAED; --muted: #9BA3AF; --line: #2B303A; --en: #4493F8; --gold: #E3B341; --ok: #3FB76B; --ok-soft: #16301F; color-scheme: dark }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.65;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 32px 56px; }
+main { max-width: 680px; margin: 0 auto; display: grid; gap: 28px; }
+header { display: flex; align-items: center; gap: 14px; }
+.mark { width: 52px; height: 52px; border-radius: 13px; background: #FFFFFF; border: 1px solid var(--line); display: grid; place-items: center; flex: none; }
+.mark svg { width: 34px; height: 34px; display: block; }
+h1 { font-family: var(--display); font-size: 28px; line-height: 1.15; margin: 0; text-wrap: balance; }
+header p { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+.ozet { background: var(--ok-soft); border-radius: 16px; padding: 16px 18px; display: grid; gap: 6px; }
+.ozet b { font-family: var(--display); font-size: 17px; color: var(--ok); }
+.ozet p { margin: 0; }
+section { display: grid; gap: 10px; }
+h2 { font-family: var(--display); font-size: 20px; margin: 0; padding-top: 8px; border-top: 1px solid var(--line); }
+h3 { font-size: 15px; margin: 8px 0 0; }
+p, li { max-width: 65ch; }
+p { margin: 0; }
+ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.tarih { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.en { color: var(--muted); }
+.en h2 { color: var(--ink); }
+a { color: var(--en); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="mark" aria-hidden="true"><svg viewBox="20 18 60 64"><polygon points="28,26 40,26 72,74 60,74" fill="#BF8700"/><rect x="28" y="26" width="12" height="48" fill="#1F2328"/><rect x="60" y="26" width="12" height="48" fill="#0969DA"/></svg></div>
+    <div><h1>Nayzem gizlilik politikası</h1><p>Hikâyelerle Türkçeden İngilizceye okuma uygulaması</p></div>
+  </header>
+
+  <div class="ozet">
+    <b>Kısaca: kişisel verini toplamıyoruz.</b>
+    <p>Hesap yok, reklam yok, takip yok. Okuduğun yazılar, öğrendiğin kelimeler ve yıldızların sadece senin telefonunda saklanır. Abonelik için yalnızca satın alma bilgisi, adın ya da e-postan olmadan işlenir.</p>
+  </div>
+
+  <section>
+    <h2>Toplanan veriler</h2>
+    <p>Nayzem adını, e-posta adresini, telefon numaranı ya da konumunu toplamaz. Uygulamayı kullanmak için hesap açman gerekmez. Okuma ilerlemen sunucularımıza gönderilmez.</p>
+  </section>
+
+  <section>
+    <h2>Telefonunda saklananlar</h2>
+    <p>Uygulamanın çalışması için şu bilgiler yalnızca kendi cihazında tutulur:</p>
+    <ul>
+      <li>okuduğun yazılar ve ilerlemen,</li>
+      <li>öğrendiğin ve tekrar ettiğin kelimeler,</li>
+      <li>Defter'deki set sonuçların ve yıldızların,</li>
+      <li>tema, seviye ve konu gibi ayarların.</li>
+    </ul>
+    <p>Bu bilgiler bize ya da başka birine gönderilmez. Uygulamayı silince hepsi telefonundan silinir. Ayarlar ekranındaki "Tüm ilerlemeyi sıfırla" düğmesiyle istediğin an silebilirsin.</p>
+  </section>
+
+  <section>
+    <h2>Abonelik ve satın alımlar</h2>
+    <p>Nayzem Premium aboneliği Apple üzerinden satılır; ödeme bilgilerini Apple işler ve biz göremeyiz. Aboneliğinin açık olup olmadığını doğrulamak için <b>RevenueCat</b> hizmetini kullanırız. RevenueCat'e şunlar gider:</p>
+    <ul>
+      <li>uygulamanın cihazına verdiği, adınla ilişkisi olmayan rastgele bir kimlik,</li>
+      <li>satın alma geçmişi (hangi plan, ne zaman başladı, ne zaman yenilenecek),</li>
+      <li>bağlantı için gereken teknik bilgiler (uygulama ve iOS sürümü, IP adresi).</li>
+    </ul>
+    <p>Bu bilgiler yalnızca aboneliğini doğrulamak ve satın alımlarını geri yüklemek için kullanılır; reklam ya da takip için kullanılmaz, satılmaz. RevenueCat'in kendi gizlilik politikası: revenuecat.com/privacy</p>
+  </section>
+
+  <section>
+    <h2>İnternet bağlantısı, reklam ve analiz</h2>
+    <p>Yazılar, kelimeler ve yazı tipleri uygulamanın içindedir; okumak için internet gerekmez. Uygulama internete yalnızca abonelik durumunu doğrulamak için bağlanır. Uygulamada reklam, analiz aracı ya da üçüncü taraf takip kodu yoktur.</p>
+  </section>
+
+  <section>
+    <h2>Çocuklar</h2>
+    <p>Nayzem her yaştan okuyucu için uygundur ve çocuklardan kişisel veri toplamaz.</p>
+  </section>
+
+  <section>
+    <h2>Değişiklikler</h2>
+    <p>Bu politika değişirse güncel hâli bu sayfada yayımlanır ve aşağıdaki tarih güncellenir.</p>
+    <p class="tarih">Son güncelleme: 11 Aralık 2026</p>
+  </section>
+
+  <section class="en" lang="en">
+    <h2>Privacy policy (English)</h2>
+    <p>Nayzem does not collect your name, email, phone number or location, and requires no account. There are no ads, no analytics and no tracking. Your reading progress, learned words and settings are stored only on your device. All texts, words and fonts are bundled in the app, so reading works offline. Nayzem Premium subscriptions are sold through Apple; we never see your payment details. To verify your subscription status and restore purchases, the app uses RevenueCat, which receives a random anonymous app user ID, your purchase history for this app, and technical connection data (app and iOS version, IP address). This data is used only to provide the subscription, never for advertising or tracking, and is not sold. Deleting the app, or using "Reset all progress" in Settings, removes your reading data from your device.</p>
+    <p class="tarih">Last updated: December 11, 2026</p>
+  </section>
+</main>
+</body>
+</html>
